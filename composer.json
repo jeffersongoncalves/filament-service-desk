@@ -19,13 +19,13 @@
         }
     ],
     "require": {
-        "php": "^8.2",
-        "filament/filament": "^5.3",
+        "php": "^8.3",
+        "filament/filament": "^6.0",
         "jeffersongoncalves/laravel-service-desk": "^1.3",
         "spatie/laravel-package-tools": "^1.14.0"
     },
     "require-dev": {
-        "jeffersongoncalves/filament-kanban": "^3.0",
+        "jeffersongoncalves/filament-kanban": "^4.0",
         "laravel/pint": "^1.0",
         "nunomaduro/collision": "^8.6",
         "orchestra/testbench": "^10.0|^11.0",

@@ -6,6 +6,7 @@ use BackedEnum;
 use Filament\Resources\Resource;
 use Filament\Support\Icons\Heroicon;
 use Filament\Tables\Table;
+use Illuminate\Auth\Access\Response;
 use JeffersonGoncalves\FilamentServiceDesk\Agent\Resources\CannedResponses\Tables\CannedResponsesTable;
 use JeffersonGoncalves\ServiceDesk\Models\CannedResponse;
 
@@ -32,9 +33,9 @@ class CannedResponseResource extends Resource
         return __('filament-service-desk::service-desk.resources.canned_response.plural_label');
     }
 
-    public static function canCreate(): bool
+    public static function getCreateAuthorizationResponse(): Response
     {
-        return false;
+        return Response::deny();
     }
 
     public static function table(Table $table): Table
